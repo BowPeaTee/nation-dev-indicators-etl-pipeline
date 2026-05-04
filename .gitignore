@@ -1,0 +1,7 @@
+capenv/
+*.pyc
+data/
+*.csv
+phase2/transform_metrics.log
+warehouse.duckdb
+*.json

@@ -1,0 +1,13 @@
+
+================================================================================
+Load Run Timestamp: 2026-04-24 13:33:06
+
+Load Time: 0.2622 seconds
+
+Row Count Verification:
+[PASS] dim_country: 20 rows matches expected 20 distinct countries.
+[PASS] dim_year: 15 rows matches expected 15 distinct years.
+[PASS] fact_development_data: 300 rows matches expected 300 total records.
+
+Warehouse Size: 2.76 MB (2895872 bytes)
+================================================================================
